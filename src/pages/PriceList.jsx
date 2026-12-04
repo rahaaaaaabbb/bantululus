@@ -26,7 +26,7 @@ const PriceList = () => {
     TAMBAHAN: [
       { title: "Paket Lengkap TA", desc: "Include Skripsi, PPT Sidang, dan Revisi tanpa batas. (Best Seller)", price: "Rp 1.499.000", prefix: "Mulai" },
       { title: "Paket Lengkap KP/PPL", desc: "Include Laporan, PPT Sidang, dan Revisi tanpa batas. (Best Seller)", price: "Rp 999.000", prefix: "Mulai" },
-      { title: "Laporan PKL", desc: "Laporan rapi dan tersusun sesuai dengan standar format kampus.", price: "Rp 149.000", prefix: "Mulai" },
+      { title: "Pembuatan Jurnal/Submit Jurnal", desc: "Membantu mengunggah naskah yang sudah siap (ready to submit) ke sistem Open Journal Systems (OJS) target.", price: "Rp 199.000", prefix: "Mulai" },
       { title: "Laporan KKN", desc: "Laporan rapi dan tersusun sesuai dengan standar format kampus.", price: "Rp 649.000", prefix: "Mulai" },
       { title: "Portofolio Digital", desc: "Tampil profesional untuk kerja & personal branding.", price: "Custom", prefix: "Harga" },
       { title: "Undangan Digital", desc: "Elegan, interaktif, dan kekinian (sudah termasuk hosting).", price: "Custom", prefix: "Harga" },
